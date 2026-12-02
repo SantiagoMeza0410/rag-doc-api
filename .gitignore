@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+
+# Environment variables (NEVER commit secrets)
+.env
+
+# OS & IDEs
+.DS_Store
+.vscode/
+.idea/
